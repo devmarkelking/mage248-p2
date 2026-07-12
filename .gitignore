@@ -1,0 +1,44 @@
+# Magento environment / sensitive config
+/app/etc/env.php
+
+# Composer dependencies
+/vendor/
+
+# Generated code
+/generated/*
+
+# Cache, logs, sessions, reports
+/var/*
+
+# Static generated files
+/pub/static/*
+
+# User uploaded media
+/pub/media/*
+
+# Magento update / setup
+/update/
+phpserver/
+
+# Composer auth credentials
+/auth.json
+
+# Environment files
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+
+# Node dependencies
+node_modules/
+
+#local environment
+/.warden
